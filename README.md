@@ -57,8 +57,8 @@ This project analyzes key user pain points in the cashback journey and proposes 
 
 ## 🎨 UI Prototype | 原型设计
 
-Figma Prototype: *(to be updated)*
-Figma 原型链接：（待更新）
+Figma Prototype | Figma 原型链接: *https://drawer-king-46170799.figma.site/*
+
 
 ---
 
@@ -78,8 +78,7 @@ Figma 原型链接：（待更新）
 2. Explore the **user journey and metrics** behind product decisions
    分析用户路径与指标，理解产品决策
 
-3. Use this project as a reference for **product case studies or interviews**
-   可用于产品案例展示或面试参考
+
 
 ---
 
@@ -94,4 +93,3 @@ Figma 原型链接：（待更新）
 * Expand interactive UI flows
   丰富交互式原型设计
 
-# ShopBack-Cashback-Optimizer
